@@ -54,7 +54,6 @@ JobVista is a full-stack job portal web application that connects job seekers wi
 - Postman
 
 ##  Project Structure
-
 ```text
 JobVista/
 │
@@ -74,61 +73,6 @@ JobVista/
 ├── .gitignore
 └── README.md
 ```
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/adarsh-kumar-tiwari/JobVista.git
-```
-
-### 2. Open the project
-
-```bash
-cd JobVista
-```
-
-### 3. Setup Backend
-
-```bash
-cd backend
-npm install
-```
-
-Create a `.env` file inside the backend folder:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
-Start the backend using the start command configured in `backend/package.json`.
-
-### 4. Setup Frontend
-
-Open another terminal:
-
-```bash
-cd front-end
-npm install
-```
-
-Create a `.env` file inside the front-end folder:
-
-```env
-VITE_API_URL=http://localhost:5000
-```
-
-Start the frontend:
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed by Vite in your browser.
-
 ##  Security
 
 - Passwords are hashed using bcrypt.
@@ -142,12 +86,3 @@ Open the local URL displayed by Vite in your browser.
 - AI-based job recommendations
 - Resume file upload functionality
 - Deployment to cloud platforms
-
-## Author
-
-**Adarsh Kumar Tiwari**
-
-- GitHub: [adarsh-kumar-tiwari](https://github.com/adarsh-kumar-tiwari)
-
----
-If you find this project useful, consider giving it a star!
